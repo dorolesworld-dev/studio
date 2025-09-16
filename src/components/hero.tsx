@@ -62,6 +62,50 @@ export default function Hero() {
             </Card>
           </div>
         </CarouselItem>
+        <CarouselItem>
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
+            <Card className="lg:col-span-2 p-0 overflow-hidden relative aspect-[16/9] lg:aspect-auto">
+              <Image src="https://picsum.photos/seed/hero5/600/400" alt="New Feature" fill className="object-cover" data-ai-hint="abstract art" />
+              <div className="relative flex flex-col justify-end h-full p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                 <div className="space-y-4">
+                    <div>
+                    <Badge variant="outline" className="bg-black/50 text-white border-white/20 text-xs">
+                        NEW FEATURE
+                    </Badge>
+                    </div>
+                    <h1 className="text-5xl font-bold">Realtime</h1>
+                    <h2 className="text-2xl font-semibold">Realtime Generation</h2>
+                    <p className="max-w-md">
+                        Experience the magic of creating with AI in realtime. Your ideas, visualized instantly.
+                    </p>
+                </div>
+                <div className="mt-6">
+                  <Button size="lg" className="bg-white text-black hover:bg-white/90">Try Realtime</Button>
+                </div>
+              </div>
+            </Card>
+            <Card className="lg:col-span-3 p-0 overflow-hidden relative aspect-[16/9] lg:aspect-auto">
+               <Image src="https://picsum.photos/seed/hero6/1200/400" alt="Video Generation" fill className="object-cover" data-ai-hint="sci-fi movie" />
+              <div className="relative flex flex-col justify-end h-full p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                <div className="space-y-4">
+                  <div>
+                    <Badge variant="outline" className="bg-black/50 text-white border-white/20 text-xs">
+                      VIDEO GENERATION
+                    </Badge>
+                  </div>
+                  <h1 className="text-5xl font-bold">Haiiku</h1>
+                  <h2 className="text-2xl font-semibold">Generate with Haiiku</h2>
+                  <p className="max-w-md">
+                    Create stunning videos from simple text prompts. Bring your stories to life with our new video generation model.
+                  </p>
+                </div>
+                <div className="mt-6">
+                   <Button size="lg" className="bg-white text-black hover:bg-white/90">Try Haiiku</Button>
+                </div>
+              </div>
+            </Card>
+          </div>
+        </CarouselItem>
       </CarouselContent>
       <CarouselPrevious className="left-4" />
       <CarouselNext className="right-4" />
