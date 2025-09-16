@@ -24,40 +24,40 @@ export default function Hero() {
                   <div className="absolute inset-0 bg-gradient-to-l from-black/20 to-transparent" />
                 </div>
               </div>
-              <div className="relative flex flex-col justify-between h-full p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
-                <div>
-                  <Badge variant="outline" className="bg-black/50 text-white border-white/20 text-xs">
-                    NEW IMAGE MODEL
-                  </Badge>
-                </div>
+              <div className="relative flex flex-col justify-end h-full p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
                 <div className="space-y-4">
+                  <div>
+                    <Badge variant="outline" className="bg-black/50 text-white border-white/20 text-xs">
+                      NEW IMAGE MODEL
+                    </Badge>
+                  </div>
                   <h1 className="text-5xl font-bold">WAN 2.2</h1>
                   <h2 className="text-2xl font-semibold">WAN 2.2 Image generation</h2>
                   <p className="max-w-md">
                     Generate complex images with the brand new and powerful WAN 2.2 model. Exceptional prompt adherence and ultra-realistic textures.
                   </p>
                 </div>
-                <div>
+                <div className="mt-6">
                   <Button size="lg" className="bg-white text-black hover:bg-white/90">Try WAN 2.2</Button>
                 </div>
               </div>
             </Card>
             <Card className="lg:col-span-2 p-0 overflow-hidden relative aspect-[16/9] lg:aspect-auto">
               <Image src="https://picsum.photos/seed/hero4/600/400" alt="Open Source" fill className="object-cover" data-ai-hint="whiskey bottle" />
-              <div className="relative flex flex-col justify-between h-full p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
-                <div>
-                  <Badge variant="outline" className="bg-black/50 text-white border-white/20 text-xs">
-                    OPEN SOURCE MODEL
-                  </Badge>
+              <div className="relative flex flex-col justify-end h-full p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                 <div className="space-y-4">
+                    <div>
+                    <Badge variant="outline" className="bg-black/50 text-white border-white/20 text-xs">
+                        OPEN SOURCE MODEL
+                    </Badge>
+                    </div>
+                    <h1 className="text-5xl font-bold">Open Source</h1>
+                    <h2 className="text-2xl font-semibold">FLUX.1 Krea</h2>
+                    <p className="max-w-md">
+                        We're making the weights to our FLUX.1 Krea model open-source. Download and run our model weights, read the technical report, or generate with it in Krea Image.
+                    </p>
                 </div>
-                <div className="space-y-4">
-                  <h1 className="text-5xl font-bold">Open Source</h1>
-                  <h2 className="text-2xl font-semibold">FLUX.1 Krea</h2>
-                  <p className="max-w-md">
-                    We're making the weights to our FLUX.1 Krea model open-source. Download and run our model weights, read the technical report, or generate with it in Krea Image.
-                  </p>
-                </div>
-                <div></div>
+                <div className="mt-6"></div>
               </div>
             </Card>
           </div>
