@@ -11,66 +11,46 @@ import {
 } from '@/components/ui/sidebar';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Logo } from '@/components/logo';
-import { Home, Plus, Settings, Sparkles, Wand2 } from 'lucide-react';
-import { usePathname } from 'next/navigation';
+import { ChevronDown, HardDrive, Settings } from 'lucide-react';
 
 const AppSidebar = () => {
-  const pathname = usePathname();
-  
   return (
-    <Sidebar>
-      <SidebarHeader className="p-4">
+    <Sidebar side="left" variant="sidebar" collapsible="none" className="bg-background border-r">
+      <SidebarHeader className="p-4 justify-between">
         <div className="flex items-center gap-2">
-          <Logo className="w-6 h-6" />
-          <h1 className="font-headline text-lg font-semibold">Krea</h1>
+          <Logo className="w-8 h-8" />
+          <h1 className="font-headline text-lg font-semibold">Krea AI</h1>
         </div>
       </SidebarHeader>
       <SidebarContent className="p-4">
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton
-              isActive={pathname === '/'}
-              tooltip="Real-time generation"
-            >
-              <Home />
-              <span>Real-time generation</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-          <SidebarMenuItem>
-            <SidebarMenuButton tooltip="Enhance & upscale">
-              <Sparkles />
-              <span>Enhance & upscale</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-          <SidebarMenuItem>
-            <SidebarMenuButton tooltip="Logo illustrations">
-              <Wand2 />
-              <span>Logo illustrations</span>
+            <SidebarMenuButton>
+              <div className="flex items-center gap-2">
+                <Avatar className="h-6 w-6">
+                  <AvatarImage src="https://picsum.photos/seed/user/32/32" data-ai-hint="user avatar" />
+                  <AvatarFallback>B</AvatarFallback>
+                </Avatar>
+                <span>benevolent...</span>
+              </div>
+              <ChevronDown className="w-4 h-4 ml-auto" />
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
       </SidebarContent>
-      <SidebarFooter className="p-4">
+      <SidebarFooter className="p-4 mt-auto">
         <SidebarMenu>
-          <SidebarMenuItem>
-            <SidebarMenuButton>
-              <Plus />
-              <span>New project</span>
+           <SidebarMenuItem>
+            <SidebarMenuButton variant="ghost">
+              <HardDrive />
+              <span>Credits</span>
+              <span className="ml-auto text-xs text-muted-foreground">100</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <SidebarMenuButton>
+            <SidebarMenuButton variant="ghost">
               <Settings />
               <span>Settings</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-          <SidebarMenuItem>
-            <SidebarMenuButton>
-              <Avatar className="h-6 w-6">
-                <AvatarImage src="https://picsum.photos/seed/user/32/32" />
-                <AvatarFallback>U</AvatarFallback>
-              </Avatar>
-              <span>User Profile</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>

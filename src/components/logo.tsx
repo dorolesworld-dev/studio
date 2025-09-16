@@ -11,14 +11,21 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
       {...props}
     >
       <path
-        d="M8 20V4L14 12L8 20Z"
+        d="M12 2L2 7V17L12 22L22 17V7L12 2Z"
         stroke="currentColor"
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
-        d="M13 4L16 9L13 14"
+        d="M2 7L12 12L22 7"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M12 22V12"
         stroke="currentColor"
         strokeWidth="2"
         strokeLinecap="round"
